@@ -1,0 +1,191 @@
+:root {
+  --ink: #172635;
+  --muted: #627181;
+  --accent: #147d78;
+  --accent-soft: #e8f2f1;
+  --line: #dce5e9;
+  --sidebar: #f3f6f7;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #e9eef0; }
+body {
+  color: var(--ink);
+  font-family: "Poppins", "Inter", "Aptos", Arial, sans-serif;
+  font-size: 9pt;
+  line-height: 1.34;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.cv {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 12mm 12mm 9mm;
+  background: var(--paper);
+  box-shadow: 0 8px 36px rgba(27, 47, 59, .12);
+  position: relative;
+}
+
+.cv-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 58mm;
+  gap: 8mm;
+  align-items: end;
+  padding-bottom: 5.2mm;
+  border-bottom: 1.5pt solid var(--accent);
+  margin-bottom: 5.2mm;
+}
+.header-copy {
+  display: flex;
+  align-items: center;
+  gap: 6mm;
+  min-width: 0;
+}
+.header-text { min-width: 0; }
+.photo {
+  flex: 0 0 auto;
+  width: 26mm;
+  height: 26mm;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5pt solid var(--accent);
+}
+.eyebrow {
+  margin: 0 0 1.4mm;
+  color: var(--accent);
+  font-size: 7pt;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+h1 {
+  margin: 0;
+  font-size: 25pt;
+  line-height: 1.05;
+  letter-spacing: -.65pt;
+  font-weight: 700;
+  color: #142635;
+}
+.headline {
+  margin: 2mm 0 0;
+  color: var(--muted);
+  font-size: 9.2pt;
+  font-weight: 500;
+  letter-spacing: .05pt;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5mm;
+  padding-bottom: .6mm;
+  color: var(--muted);
+  font-size: 8.2pt;
+  overflow-wrap: anywhere;
+}
+.contact a { color: inherit; text-decoration: none; }
+.contact a:first-child::before { content: "TEL  "; color: var(--accent); font-weight: 700; }
+.contact a:nth-child(2)::before { content: "MAIL  "; color: var(--accent); font-weight: 700; }
+.contact span::before { content: "WEB  "; color: var(--accent); font-weight: 700; }
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.68fr) minmax(0, 1fr);
+  gap: 7mm;
+  align-items: start;
+}
+.primary-column { min-width: 0; }
+.sidebar {
+  min-width: 0;
+  background: var(--sidebar);
+  border-top: 2.2pt solid var(--accent);
+  padding: 4.2mm 4.2mm 3.2mm;
+}
+.section { margin: 0 0 4.2mm; break-inside: avoid; }
+.section h2 {
+  margin: 0 0 2.3mm;
+  color: var(--accent);
+  font-size: 10pt;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+.profile p { margin: 0; font-size: 9pt; line-height: 1.42; }
+.entry { margin: 0 0 3.2mm; break-inside: avoid; }
+.entry-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2mm;
+}
+.entry h3, .skill-group h3, .education-item h3 {
+  margin: 0;
+  color: #20394a;
+  font-size: 9.2pt;
+  line-height: 1.22;
+  font-weight: 700;
+}
+.date {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 7.9pt;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.org {
+  margin: .55mm 0 1.05mm;
+  color: var(--accent);
+  font-size: 8.2pt;
+  font-weight: 600;
+}
+ul { margin: 0; padding-left: 3.5mm; }
+li { margin: 0 0 .75mm; padding-left: .3mm; }
+li::marker { color: var(--accent); }
+.entry p:not(.org) { margin: 1mm 0 0; }
+.compact { margin-bottom: 0; }
+
+.skill-group { margin: 0 0 2.7mm; break-inside: avoid; }
+.skill-group h3 { font-size: 8.7pt; margin-bottom: .7mm; }
+.skill-group p {
+  margin: 0;
+  color: #485968;
+  font-size: 8.2pt;
+  line-height: 1.38;
+}
+.education { margin-top: 4.5mm; }
+.education-item { margin-bottom: 2.2mm; break-inside: avoid; }
+.education-item h3 { font-size: 8.3pt; }
+.education-item p {
+  margin: .45mm 0 0;
+  color: var(--muted);
+  font-size: 7.9pt;
+}
+.languages p { margin: 0; font-size: 8.5pt; font-weight: 600; }
+.cv-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 4mm;
+  margin-top: 3mm;
+  padding-top: 2mm;
+  border-top: .5pt solid var(--line);
+  color: #84919b;
+  font-size: 7.2pt;
+}
+
+@page { size: A4; margin: 0; }
+@media print {
+  html, body { width: 210mm; height: 297mm; background: #fff; }
+  .cv { margin: 0; box-shadow: none; }
+  a { color: inherit; text-decoration: none; }
+}
+
+/* Vista en pantallas pequeñas; la exportación PDF siempre conserva A4. */
+@media screen and (max-width: 800px) {
+  .cv { width: 100%; min-height: 0; padding: 24px; }
+  .cv-header { grid-template-columns: 1fr; gap: 12px; }
+  .cv-grid { grid-template-columns: 1fr; gap: 20px; }
+  .sidebar { padding: 18px; }
+  .entry-heading { flex-wrap: wrap; }
+}

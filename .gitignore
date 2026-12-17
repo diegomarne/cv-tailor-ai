@@ -1,0 +1,17 @@
+.DS_Store
+
+node_modules/
+candidaturas/
+images/*
+!images/cv-template-photo.JPG
+tmp/
+
+seguimiento.csv
+*.pdf
+!originals/cv-template.pdf
+
+originals/cv.yaml
+originals/cv.html
+
+docs/profile/profile.md
+docs/profile/profile-details/*.md

@@ -1,0 +1,87 @@
+# CV de ejemplo de John Doe (datos ficticios).
+# Edita solo este archivo y después ejecuta: npm run build -- originals-template/cv.yaml
+# Los valores son texto plano: no incluyas etiquetas HTML.
+# Los "id" identifican cada bloque (se usan como data-agent-editable en el HTML).
+
+pagina:
+  idioma: "es"
+  titulo: "John Doe | CV"
+  descripcion: "Currículum de John Doe"
+
+cabecera:
+  etiqueta: "CURRÍCULUM VITAE"
+  foto: "images/cv-template-photo.JPG"
+  nombre: "John Doe"
+  titular: "Product Owner · Producto digital · Integraciones"
+  contacto:
+    telefono: "+34 600 000 000"
+    email: "john.doe@example.com"
+
+perfil:
+  titulo: "Perfil profesional"
+  texto: "Más de 8 años en tecnología. Los últimos 4 años como Product Owner en una empresa de logística, donde defino el backlog, traduzco las necesidades de negocio en requisitos e historias de usuario, y coordino el trabajo con desarrollo y proveedores. Experiencia en APIs REST y en integraciones entre sistemas."
+
+experiencia:
+  titulo: "Experiencia profesional"
+  empleos:
+    - id: "job-current"
+      puesto: "Product Owner"
+      periodo: "ene. 2022 – actualidad"
+      empresa: "Acme Logística"
+      descripcion:
+        - "Product Owner de la plataforma de seguimiento de envíos, con un equipo de 5 personas. Priorizo el backlog con Scrum y Jira."
+        - "Diseño los flujos de usuario y valido cada entrega con una demo para el equipo de operaciones."
+        - "Coordino la integración con dos proveedores de transporte mediante APIs REST."
+
+    - id: "job-previous"
+      puesto: "Analista funcional"
+      periodo: "mar. 2019 – dic. 2021"
+      empresa: "Globex Software"
+      descripcion:
+        - "Recogí las necesidades de los clientes y las traduje en requisitos funcionales y técnicos para el equipo de desarrollo."
+        - "Documenté los procesos de facturación y detecté ineficiencias que redujeron los pasos manuales."
+
+    - id: "job-first"
+      puesto: "Desarrollador Web"
+      periodo: "jun. 2016 – feb. 2019"
+      empresa: "Initech"
+      descripcion:
+        - "Desarrollé aplicaciones web con PHP y JavaScript, y APIs REST para clientes del sector retail."
+
+proyectos:
+  titulo: "Proyecto destacado"
+  items:
+    - id: "project-example"
+      nombre: "tienda-ejemplo.com"
+      periodo: "2017 – Actualidad"
+      descripcion: "Desarrollo y mantengo una tienda online para una asociación local, con pagos integrados y gestión de pedidos."
+
+competencias:
+  titulo: "Competencias"
+  grupos:
+    - id: "skill-analysis"
+      titulo: "Producto y análisis"
+      texto: "Product Owner, backlog, priorización, historias de usuario, criterios de aceptación, Scrum, Kanban y Jira."
+
+    - id: "skill-systems"
+      titulo: "Sistemas e integración"
+      texto: "APIs REST, JSON, integración entre sistemas, pruebas de API con Postman, SQL, Git y GitHub."
+
+    - id: "skill-development"
+      titulo: "Desarrollo"
+      texto: "JavaScript, PHP y HTML/CSS."
+
+formacion:
+  titulo: "Formación"
+  estudios:
+    - id: "education-web"
+      titulo: "Grado Superior en Desarrollo de Aplicaciones Web"
+      detalle: "Instituto Ejemplo · 2014–2016"
+
+idiomas:
+  titulo: "Idiomas"
+  texto: "Español (nativo) · Inglés C1"
+
+pie:
+  - "John Doe"
+  - "Producto digital · Desarrollo · Análisis funcional"
